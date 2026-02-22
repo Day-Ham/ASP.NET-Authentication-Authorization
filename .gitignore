@@ -1,0 +1,36 @@
+## Visual Studio 
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build outputs
+[Bb]in/
+[Oo]bj/
+
+## Publish output
+publish/
+
+## Testing
+TestResults/
+
+## Operating System files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## .NET Core / .NET 9 specific
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Secrets / Environment
+appsettings.Development.json
+UserSecrets/
