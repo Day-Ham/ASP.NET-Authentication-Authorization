@@ -9,6 +9,7 @@ using Microsoft.IdentityModel.Tokens;
 using System.Text;
 using System.IdentityModel.Tokens.Jwt;
 using JWTAuthDotNet9.Servicies;
+using Microsoft.AspNetCore.Authorization;
 
 namespace JWTAuthDotNet9.Controllers
 {
@@ -38,6 +39,13 @@ namespace JWTAuthDotNet9.Controllers
             }
             return Ok(token);
 
+        }
+
+        [Authorize]
+        [HttpGet]
+        public IActionResult AuthenticatedOnlyEndpoint()
+        {
+            return Ok("Hello Admin");
         }
     }
 }
