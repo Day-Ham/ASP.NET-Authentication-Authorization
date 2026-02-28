@@ -6,6 +6,7 @@
         public float Amount { get; set; }
         public DateTime Date { get; set; }
         public string LocationOfDonation { get; set; } = string.Empty;
+
     }
 }
  

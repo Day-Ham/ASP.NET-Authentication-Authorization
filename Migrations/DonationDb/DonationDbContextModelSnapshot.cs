@@ -31,6 +31,10 @@ namespace JWTAuthDotNet9.Migrations.DonationDb
                     b.Property<float>("Amount")
                         .HasColumnType("real");
 
+                    b.Property<string>("BloodType")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<DateTime>("Date")
                         .HasColumnType("datetime2");
 
@@ -38,8 +42,9 @@ namespace JWTAuthDotNet9.Migrations.DonationDb
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<Guid>("UserId")
-                        .HasColumnType("uniqueidentifier");
+                    b.Property<string>("NameOfStaff")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
 
                     b.HasKey("Id");
 

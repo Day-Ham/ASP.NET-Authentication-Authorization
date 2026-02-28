@@ -33,7 +33,7 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme).AddJw
 });
 
 builder.Services.AddScoped<IAuthService, AuthService>();// every request will get a new instance of AuthService and it will be disposed at the end of the request
-
+builder.Services.AddScoped<IDonationService, DonationService>();
 
 var app = builder.Build();
 

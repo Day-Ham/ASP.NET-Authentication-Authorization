@@ -5,6 +5,7 @@ namespace JWTAuthDotNet9.Servicies
 {
     public interface IDonationService
     {
-        Task<DonationRecord?> RegisterAsync(UserDTO request);
+        Task<DonationRecord?> RecordDonation(DonationDTO request);
+        Task<DonationRecord?> GetDonationRecord(DonationDTO request);
     }
 }
